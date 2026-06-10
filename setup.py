@@ -124,6 +124,10 @@ setup(
     packages=[SKILL_PKG, f"{SKILL_PKG}.util"],
     package_data={SKILL_PKG: find_resource_files()},
     include_package_data=True,
-    extras_require={"test": ["ovoscope>=0.13.1", "pytest>=7.0.0", "pytest-timeout>=2.0.0"]},
+    extras_require={
+        "test": ["mock", "ovoscope>=0.13.1", "pytest>=7.0.0", "pytest-timeout>=2.0.0",
+                 "ovos-adapt-parser", "ovos-padatious-pipeline-plugin"],
+        "dev": ["mock", "ovoscope>=0.13.1", "ovos-adapt-parser", "ovos-padatious-pipeline-plugin"],
+    },
     entry_points={"ovos.plugin.skill": PLUGIN_ENTRY_POINT}
 )
