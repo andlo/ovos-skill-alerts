@@ -124,5 +124,6 @@ setup(
     packages=[SKILL_PKG, f"{SKILL_PKG}.util"],
     package_data={SKILL_PKG: find_resource_files()},
     include_package_data=True,
+    extras_require={"test": ["ovoscope>=0.13.1", "pytest>=7.0.0", "pytest-timeout>=2.0.0"]},
     entry_points={"ovos.plugin.skill": PLUGIN_ENTRY_POINT}
 )
